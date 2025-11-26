@@ -11,7 +11,7 @@ export default function ContactsPage() {
 
                 <div className="grid sm:grid-cols-2 gap-6">
                     <div className="p-6 bg-white shadow-md rounded-2xl">
-                        <h2 className="text-2xl font-semibold mb-4">Связаться с нами</h2>
+                        <h2 className="dark:text-black  text-2xl font-semibold mb-4">Связаться с нами</h2>
                         <p className="text-gray-700 mb-3">
                             📍 <strong>Адрес:</strong> г. Киев, ул. Продуктовая, 12
                         </p>
@@ -27,7 +27,7 @@ export default function ContactsPage() {
                     </div>
 
                     <div className="p-6 bg-white shadow-md rounded-2xl">
-                        <h2 className="text-2xl font-semibold mb-4">Мы в мессенджерах</h2>
+                        <h2 className="dark:text-black  text-2xl font-semibold mb-4">Мы в мессенджерах</h2>
                         <div className="flex flex-col gap-3 text-lg">
                             <a className="text-blue-600 underline" href="https://t.me/">Telegram</a>
                             <a className="text-purple-600 underline" href="#">Viber</a>

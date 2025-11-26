@@ -12,7 +12,7 @@ export default function Header() {
             <div className="max-w-6xl mx-auto flex items-center justify-between p-4">
 
                 {/* Logo */}
-                <Link href="/" className="text-xl font-bold">
+                <Link href="/" className="dark:text-black  text-xl font-bold">
                     LOGO
                 </Link>
 

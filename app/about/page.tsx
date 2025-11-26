@@ -18,17 +18,17 @@ export default function AboutPage() {
 
                 <div className="grid sm:grid-cols-3 gap-6 mt-10">
                     <div className="p-6 bg-white shadow-md rounded-2xl text-center">
-                        <h3 className="text-xl font-semibold mb-2">10+ лет</h3>
+                        <h3 className="dark:text-black text-xl font-semibold mb-2">10+ лет</h3>
                         <p className="text-gray-600">Работы на рынке</p>
                     </div>
 
                     <div className="p-6 bg-white shadow-md rounded-2xl text-center">
-                        <h3 className="text-xl font-semibold mb-2">1000+</h3>
+                        <h3 className=" dark:text-black text-xl font-semibold mb-2">1000+</h3>
                         <p className="text-gray-600">Довольных клиентов</p>
                     </div>
 
                     <div className="p-6 bg-white shadow-md rounded-2xl text-center">
-                        <h3 className="text-xl font-semibold mb-2">300+</h3>
+                        <h3 className="dark:text-black  text-xl font-semibold mb-2">300+</h3>
                         <p className="text-gray-600">Ежедневных заказов</p>
                     </div>
                 </div>
